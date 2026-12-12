@@ -1,0 +1,2 @@
+# Opsional: hanya untuk menyimpan grafik PNG (menu 5). Aplikasi inti tanpa dependensi.
+matplotlib
